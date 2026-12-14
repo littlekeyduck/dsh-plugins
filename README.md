@@ -30,13 +30,13 @@ https://gcore.jsdelivr.net/gh/littlekeyduck/dsh-plugins@<commit>/index.json
 
 | 插件 | `name` | 版本 | 仓库 |
 | --- | --- | --- | --- |
-| 对话管理 | `@local/dsh-conversation-admin` | 1.1.2 / 1.1.1 / 1.1.0 | [dsh-conversation-admin](https://github.com/littlekeyduck/dsh-conversation-admin) |
+| 对话管理 | `@local/dsh-conversation-admin` | 1.1.3 / 1.1.2 / 1.1.1 / 1.1.0 | [dsh-conversation-admin](https://github.com/littlekeyduck/dsh-conversation-admin) |
 | 移动工作区 | `dsh-portable-workspace` | 0.1.19 | [dsh-portable-workspace](https://github.com/littlekeyduck/dsh-portable-workspace) |
 
 装的时候市场拼的是 `git+<source.url>#<commit>`（仓库里是子目录时再加 `#path:<dir>`），`name` 只用于展示与索引，但必须和包 `package.json` 的 `name` 一致。手工装：
 
 ```
-plugin_manager install_bundle  target=github:littlekeyduck/dsh-conversation-admin#8e701932b2f7f38041736bafd9887d7b59014cc7
+plugin_manager install_bundle  target=github:littlekeyduck/dsh-conversation-admin#88077dc3637acadaf0060b145251c1b58f0e8562
 plugin_manager install_bundle  target=github:littlekeyduck/dsh-portable-workspace#062403baef7036936f87f20f0abc9eb4091017f4
 ```
 

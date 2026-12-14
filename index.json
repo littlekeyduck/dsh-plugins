@@ -16,8 +16,8 @@
         "zh": "对话管理"
       },
       "description": {
-        "en": "Adds a permanent delete row to a conversation menu and a workspace-grouped deletion panel that also clears projection caches and subagent sessions.",
-        "zh": "在会话菜单中加入永久删除，并提供按工作区分组的删除面板，同时清理投影缓存与子代理会话。"
+        "en": "Adds a permanent delete row to a conversation menu and a workspace-grouped deletion panel: each conversation is detached and marked hidden before its log, projection cache record, and subagent sessions leave the disk, so the row never returns after a reload.",
+        "zh": "在会话菜单中加入永久删除，并提供按工作区分组的删除面板：先把对话从工作区摘除并写入隐藏标记，再清理日志、投影缓存与子代理会话，刷新后不会再出现。"
       },
       "author": "littlekeyduck",
       "homepage": "https://github.com/littlekeyduck/dsh-conversation-admin#readme",
@@ -35,6 +35,18 @@
         ]
       },
       "versions": [
+        {
+          "version": "1.1.3",
+          "publishTimestamp": 1797248030,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/littlekeyduck/dsh-conversation-admin",
+            "commit": "88077dc3637acadaf0060b145251c1b58f0e8562"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2"
+          }
+        },
         {
           "version": "1.1.2",
           "publishTimestamp": 1796958500,
